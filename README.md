@@ -59,8 +59,8 @@ Vehicle-Operations-Management-System/
 
 This project is being developed as a Final Year Project (FYP).
 
-**Logo** 
-<img width="1024" height="1024" alt="Logo" src="https://github.com/user-attachments/assets/3f0f3cf6-c841-4837-b25e-afa315c8bcae" />
+## Logo 
+<img width="60" height="60" alt="Logo" src="https://github.com/user-attachments/assets/3f0f3cf6-c841-4837-b25e-afa315c8bcae" />
 
 
 ## Developer
